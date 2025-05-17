@@ -65,3 +65,7 @@ dependencies {
 
     api("tk.zielony:carbon:0.16.0.1")
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
